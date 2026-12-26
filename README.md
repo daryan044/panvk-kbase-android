@@ -14,3 +14,15 @@ at commit `cf70e02b918e1864cbcd746a7fefa57b96c673ce`:
 - `UPSTREAM-README.md`, the original README
 
 All credit for the patches goes to their authors. Changes and issues belong upstream.
+
+## Releases
+
+Each holds one Mesa source archive, unchanged, for builds to fall back on when Mesa's own
+servers refuse or don't answer:
+
+- `mesa-5a07217`: the Mesa commit in `sources.lock`, as gitlab.freedesktop.org's archive of it
+  (used by `build-panvk.sh`)
+- `mesa-26.2.4`: Mesa 26.2.4 as released on archive.mesa3d.org (used by `build-mesa.sh`, the
+  Adreno driver)
+
+Tessera checks each against its SHA-256 before building.
